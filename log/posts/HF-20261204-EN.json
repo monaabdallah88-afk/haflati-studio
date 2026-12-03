@@ -1,0 +1,17 @@
+{
+  "post_code": "HF-20261204-EN",
+  "ok": false,
+  "errors": [
+    "HF-20261204-EN.jpg: off-canvas: remember?",
+    "HF-20261204-EN.jpg: overlap: 'Be the name they' / 'remember?'"
+  ],
+  "urls": [],
+  "covers": null,
+  "zernio": {
+    "status": "not_scheduled",
+    "reason": "render or layout check failed"
+  },
+  "lang": "en",
+  "format": "hero",
+  "logged_at": "2026-12-03T04:00:52Z"
+}
