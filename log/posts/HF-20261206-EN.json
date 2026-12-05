@@ -1,0 +1,20 @@
+{
+  "post_code": "HF-20261206-EN",
+  "ok": true,
+  "errors": [],
+  "urls": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261206-EN/HF-20261206-EN.jpg"
+  ],
+  "covers": [],
+  "zernio": {
+    "http": 201,
+    "post_id": "6b138cb14458e01e0d84854f",
+    "status": "scheduled",
+    "message": "Post scheduled successfully",
+    "warnings": null,
+    "scheduled_for": "2026-12-06T20:00:00+04:00"
+  },
+  "lang": "en",
+  "format": "split",
+  "logged_at": "2026-12-05T04:01:54Z"
+}
