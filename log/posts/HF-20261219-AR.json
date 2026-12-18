@@ -1,0 +1,17 @@
+{
+  "post_code": "HF-20261219-AR",
+  "ok": false,
+  "errors": [
+    "HF-20261219-AR.mp4: low contrast 4.3:1 (needs 4.5:1) for #FFFFFF: ليالي الشتاء تجمع الأحبة",
+    "HF-20261219-AR.mp4: low contrast 4.3:1 (needs 4.5:1) for #FFFFFF: ليالي الشتاء تجمع الأحبة"
+  ],
+  "urls": [],
+  "covers": null,
+  "zernio": {
+    "status": "not_scheduled",
+    "reason": "render or layout check failed"
+  },
+  "lang": "ar",
+  "format": "reel",
+  "logged_at": "2026-12-18T04:01:58Z"
+}
