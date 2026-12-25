@@ -1,0 +1,20 @@
+{
+  "post_code": "HF-20261226-AR",
+  "ok": true,
+  "errors": [],
+  "urls": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261226-AR/HF-20261226-AR.jpg"
+  ],
+  "covers": [],
+  "zernio": {
+    "http": 201,
+    "post_id": "6b2dea9b21743f2feb366479",
+    "status": "scheduled",
+    "message": "Post scheduled successfully",
+    "warnings": null,
+    "scheduled_for": "2026-12-26T12:30:00+04:00"
+  },
+  "lang": "ar",
+  "format": "photo_line",
+  "logged_at": "2026-12-25T04:01:31Z"
+}
