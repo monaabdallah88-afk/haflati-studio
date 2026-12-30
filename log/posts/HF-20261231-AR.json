@@ -1,0 +1,24 @@
+{
+  "post_code": "HF-20261231-AR",
+  "ok": true,
+  "errors": [],
+  "urls": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261231-AR/HF-20261231-AR_01.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261231-AR/HF-20261231-AR_02.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261231-AR/HF-20261231-AR_03.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261231-AR/HF-20261231-AR_04.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2026-12/HF-20261231-AR/HF-20261231-AR_05.jpg"
+  ],
+  "covers": [],
+  "zernio": {
+    "http": 201,
+    "post_id": "6b34824ea93b8c2861762a7b",
+    "status": "scheduled",
+    "message": "Post scheduled successfully",
+    "warnings": null,
+    "scheduled_for": "2026-12-31T12:30:00+04:00"
+  },
+  "lang": "ar",
+  "format": "carousel",
+  "logged_at": "2026-12-30T04:02:23Z"
+}
