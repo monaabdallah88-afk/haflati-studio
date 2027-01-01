@@ -1,0 +1,22 @@
+{
+  "post_code": "HF-20270102-EN",
+  "ok": false,
+  "errors": [
+    "files committed but GitHub Pages did not serve them within 6 minutes"
+  ],
+  "urls": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270102-EN/HF-20270102-EN_01.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270102-EN/HF-20270102-EN_02.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270102-EN/HF-20270102-EN_03.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270102-EN/HF-20270102-EN_04.jpg",
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270102-EN/HF-20270102-EN_05.jpg"
+  ],
+  "covers": [],
+  "zernio": {
+    "status": "not_scheduled",
+    "reason": "render or layout check failed"
+  },
+  "lang": "en",
+  "format": "carousel",
+  "logged_at": "2027-01-01T04:07:23Z"
+}
