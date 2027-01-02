@@ -1,0 +1,22 @@
+{
+  "post_code": "HF-20270103-AR",
+  "ok": true,
+  "errors": [],
+  "urls": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270103-AR/HF-20270103-AR.mp4"
+  ],
+  "covers": [
+    "https://monaabdallah88-afk.github.io/haflati-studio/renders/2027-01/HF-20270103-AR/HF-20270103-AR_cover.jpg"
+  ],
+  "zernio": {
+    "http": 201,
+    "post_id": "6b3876eb37b03567a91f5472",
+    "status": "scheduled",
+    "message": "Post scheduled successfully",
+    "warnings": null,
+    "scheduled_for": "2027-01-03T12:30:00+04:00"
+  },
+  "lang": "ar",
+  "format": "reel",
+  "logged_at": "2027-01-02T04:02:51Z"
+}
